@@ -96,3 +96,7 @@ Currently exploring **ROS2 navigation**, **embodied artificial intelligence**, a
 <sub>✦ built with curiosity, driven by fun ✦</sub>
 
 </div>
+
+## License / 许可证
+
+Project-owned original material: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). See [license scope](LICENSE-SCOPE.md) for exclusions, third-party terms, and prior grants.
